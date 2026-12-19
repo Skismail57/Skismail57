@@ -6,7 +6,7 @@
 
 <table align="center" border="0">
 <tr align="center">
-  <td valign="middle"><a href="https://sk-ismail-portfolio.onrender.com/"><img src="./assets/icons/portfolio.png?v=24" alt="Portfolio" width="34" height="34"></a>&nbsp;Portfolio</td>
+  <td valign="middle"><a href="https://sk-ismail-portfolio.onrender.com/"><img src="./assets/icons/portfolio-icon.svg?v=1" alt="Portfolio" width="34" height="34"></a>&nbsp;Portfolio</td>
   <td valign="middle"><a href="https://github.com/Skismail57"><img src="./assets/icons/github.png?v=24" alt="GitHub" width="34" height="34"></a>&nbsp;GitHub</td>
   <td valign="middle"><a href="https://www.linkedin.com/in/s-k-ismail-b5ba942b7"><img src="./assets/icons/linkedin.png?v=24" alt="LinkedIn" width="34" height="34"></a>&nbsp;LinkedIn</td>
   <td valign="middle"><a href="mailto:shaikhmismail66@gmail.com"><img src="./assets/icons/gmail.png?v=24" alt="Gmail" width="34" height="34"></a>&nbsp;Gmail</td>
@@ -14,8 +14,6 @@
   <td valign="middle"><img src="./assets/icons/location.png?v=24" alt="Bengaluru, India" width="34" height="34">&nbsp;Bengaluru,&nbsp;India</td>
 </tr>
 </table>
-
-<p align="center"><b>Bengaluru, Karnataka, India</b> &nbsp;·&nbsp; <a href="https://sk-ismail-portfolio.onrender.com/">sk-ismail-portfolio.onrender.com</a></p>
 
 > **Engineering reliable software. Building intelligent systems. Delivering scalable solutions.**
 
