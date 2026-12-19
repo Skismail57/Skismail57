@@ -68,6 +68,12 @@ Open to full-time developer roles in Python backend and full stack web developme
 </picture>
 </div>
 
+## Projects
+
+<div align="center">
+<img alt="Animated showcase of S K Ismail's projects" src="./assets/projects.svg?v=1" width="100%">
+</div>
+
 ## Contribution Analytics
 
 <div align="center">
