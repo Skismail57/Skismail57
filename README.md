@@ -78,12 +78,6 @@ Open to full-time developer roles in Python backend and full stack web developme
 </picture>
 </div>
 
-## Trophies &amp; Achievements
-
-<div align="center">
-<img alt="GitHub trophies and achievements for Skismail57" src="https://github-trophies.vercel.app/?username=Skismail57&title=MultiLanguage,LongTimeUser,Commits,Stars,Repositories,Followers,PullRequest&column=7&margin-w=10&margin-h=10&theme=algolia" width="100%">
-</div>
-
 ## Build Pipeline
 
 <div align="center">
