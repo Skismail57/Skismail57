@@ -3,10 +3,10 @@
  "generated": "2026-12-19",
  "source": "GitHub REST API",
  "repos_scanned": 12,
- "total_bytes": 130767735,
+ "total_bytes": 130778208,
  "languages": {
   "Python": {
-   "bytes": 97295238,
+   "bytes": 97305018,
    "repos": 9,
    "percent": 74.4
   },
@@ -16,12 +16,12 @@
    "percent": 1.96
   },
   "JavaScript": {
-   "bytes": 24436906,
+   "bytes": 24437643,
    "repos": 8,
    "percent": 18.69
   },
   "CSS": {
-   "bytes": 2816313,
+   "bytes": 2816269,
    "repos": 8,
    "percent": 2.15
   },
