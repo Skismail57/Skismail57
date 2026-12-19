@@ -1,16 +1,16 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg?v=23">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=23">
-  <img alt="S K Ismail - Python Backend Developer | Full Stack Web Developer. Portfolio: sk-ismail-portfolio.onrender.com" src="./assets/banner.svg?v=23" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg?v=24">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=24">
+  <img alt="S K Ismail - Python Backend Developer | Full Stack Web Developer. Portfolio: sk-ismail-portfolio.onrender.com" src="./assets/banner.svg?v=24" width="100%">
 </picture>
 
 <p align="center">
-  <a href="https://sk-ismail-portfolio.onrender.com/"><img src="./assets/icons/portfolio.png?v=23" alt="Portfolio" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://github.com/Skismail57"><img src="./assets/icons/github.png?v=23" alt="GitHub" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/s-k-ismail-b5ba942b7"><img src="./assets/icons/linkedin.png?v=23" alt="LinkedIn" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="mailto:shaikhmismail66@gmail.com"><img src="./assets/icons/gmail.png?v=23" alt="Email" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://wa.me/918904851665"><img src="./assets/icons/whatsapp.png?v=23" alt="WhatsApp" width="40" height="40"></a>&nbsp;&nbsp;
-  <img src="./assets/icons/location.png?v=23" alt="Bengaluru, India" width="40" height="40">
+  <a href="https://sk-ismail-portfolio.onrender.com/"><img src="./assets/icons/portfolio.png?v=24" alt="Portfolio" width="40" height="40"></a>&nbsp;&nbsp;
+  <a href="https://github.com/Skismail57"><img src="./assets/icons/github.png?v=24" alt="GitHub" width="40" height="40"></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/s-k-ismail-b5ba942b7"><img src="./assets/icons/linkedin.png?v=24" alt="LinkedIn" width="40" height="40"></a>&nbsp;&nbsp;
+  <a href="mailto:shaikhmismail66@gmail.com"><img src="./assets/icons/gmail.png?v=24" alt="Email" width="40" height="40"></a>&nbsp;&nbsp;
+  <a href="https://wa.me/918904851665"><img src="./assets/icons/whatsapp.png?v=24" alt="WhatsApp" width="40" height="40"></a>&nbsp;&nbsp;
+  <img src="./assets/icons/location.png?v=24" alt="Bengaluru, India" width="40" height="40">
 </p>
 
 <p align="center"><b>Bengaluru, Karnataka, India</b> &nbsp;·&nbsp; <a href="https://sk-ismail-portfolio.onrender.com/">sk-ismail-portfolio.onrender.com</a></p>
@@ -21,7 +21,7 @@
 <tr>
 <td width="34%" align="center" valign="top">
 
-<img src="./assets/lanyard.svg?v=23" alt="S K Ismail ID badge" width="300">
+<img src="./assets/lanyard.svg?v=24" alt="S K Ismail ID badge" width="300">
 
 </td>
 <td width="66%" valign="top">
@@ -57,9 +57,9 @@ Holding a Diploma in Computer Science and a BE in AI & Machine Learning, along w
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/live-terminal.svg?v=23">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/live-terminal-light.svg?v=23">
-  <img alt="Terminal showing S K Ismail skills, education, experience and contact details" src="./assets/live-terminal.svg?v=23" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/live-terminal.svg?v=24">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/live-terminal-light.svg?v=24">
+  <img alt="Terminal showing S K Ismail skills, education, experience and contact details" src="./assets/live-terminal.svg?v=24" width="100%">
 </picture>
 </div>
 
@@ -101,9 +101,9 @@ Holding a Diploma in Computer Science and a BE in AI & Machine Learning, along w
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg?v=23">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/analytics-light.svg?v=23">
-  <img alt="Live contribution analytics dashboard: KPIs, monthly bars, weekday chart, cumulative growth, activity mix, heatmap, GitHub overview and top languages" src="./assets/analytics.svg?v=23" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg?v=24">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/analytics-light.svg?v=24">
+  <img alt="Live contribution analytics dashboard: KPIs, monthly bars, weekday chart, cumulative growth, activity mix, heatmap, GitHub overview and top languages" src="./assets/analytics.svg?v=24" width="100%">
 </picture>
 </div>
 
@@ -111,19 +111,19 @@ Holding a Diploma in Computer Science and a BE in AI & Machine Learning, along w
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline.svg?v=23">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg?v=23">
-  <img alt="Animated CI/CD pipeline: code, test, build, docker, deploy" src="./assets/pipeline.svg?v=23" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline.svg?v=24">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg?v=24">
+  <img alt="Animated CI/CD pipeline: code, test, build, docker, deploy" src="./assets/pipeline.svg?v=24" width="100%">
 </picture>
 </div>
 
-## Contribution Activity
+## Contribution Skyline
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-skyline.svg?v=23">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-skyline-light.svg?v=23">
-  <img alt="Contribution activity: totals, streaks, monthly bars and daily heatmap" src="./assets/contrib-skyline.svg?v=23" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-skyline.svg?v=24">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-skyline-light.svg?v=24">
+  <img alt="3D contribution skyline of the last 12 months" src="./assets/contrib-skyline.svg?v=24" width="100%">
 </picture>
 </div>
 
@@ -131,8 +131,8 @@ Holding a Diploma in Computer Science and a BE in AI & Machine Learning, along w
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer.svg?v=23">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg?v=23">
-  <img alt="S K Ismail - Python Backend Developer. Open to developer roles. sk-ismail-portfolio.onrender.com" src="./assets/footer.svg?v=23" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer.svg?v=24">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg?v=24">
+  <img alt="S K Ismail - Python Backend Developer. Open to developer roles. sk-ismail-portfolio.onrender.com" src="./assets/footer.svg?v=24" width="100%">
 </picture>
 </div>

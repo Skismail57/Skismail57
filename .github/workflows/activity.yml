@@ -15,13 +15,9 @@ jobs:
         run: python tools/gen_analytics.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Refresh contribution skyline
-        run: python tools/gen_activity.py
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data assets/analytics.svg assets/analytics-light.svg assets/contrib-skyline.svg assets/contrib-skyline-light.svg
+          git add data assets/analytics.svg assets/analytics-light.svg
           git diff --staged --quiet || (git commit -m "chore: refresh contribution activity" && git push)
