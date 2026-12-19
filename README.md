@@ -104,6 +104,16 @@ Open to full-time developer roles in Python backend and full stack web developme
 </picture>
 </div>
 
+## Contribution Shooter
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/shooter.svg?v=1">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/shooter-light.svg?v=1">
+  <img alt="Animated space shooter where each enemy destroyed represents a month of contributions" src="./assets/shooter.svg?v=1" width="100%">
+</picture>
+</div>
+
 <br>
 
 <div align="center">
