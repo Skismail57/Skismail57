@@ -78,9 +78,9 @@ Open to full-time developer roles in Python backend and full stack web developme
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.svg?v=1">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg?v=1">
-  <img alt="Top usage languages of S K Ismail by byte share across his own public repositories, with a live profile grade ring" src="./assets/languages.svg?v=1" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg?v=2">
+  <img alt="Top usage languages of S K Ismail by byte share across his own public repositories" src="./assets/languages.svg?v=2" width="100%">
 </picture>
 </div>
 

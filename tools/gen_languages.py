@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds assets/languages*.svg (Top Usage Languages card) and assets/grade*.svg (profile grade ring).
+"""Builds assets/languages*.svg (Top Usage Languages card).
 
 Language share = total language bytes reported by the GitHub REST API for every non-fork
 repository owned by the user (GET /users/{u}/repos then GET /repos/{u}/{r}/languages).
@@ -15,7 +15,7 @@ from common import Ctx, esc, f, SANS, MONO, DARK, LIGHT, ROOT, USERNAME  # noqa:
 LANGDATA = ROOT / "data" / "languages.json"
 PROFILE = ROOT / "data" / "profile.json"
 CONTRIB = ROOT / "data" / "contributions.json"
-W, H = 1000, 430
+W, H = 708, 430
 API = "https://api.github.com"
 
 # GitHub linguist colours for the languages that show up in this account (fallback = brand tints).
@@ -112,8 +112,8 @@ def visible(langs, limit=9):
     return head + ([("Other", round(rest, 2))] if rest > 0 else [])
 
 
-def card(P, out, data, prof, score, letter, breakdown):
-    ctx = Ctx(); e, roy, t = P["electric"], P["royal"], P["tint"]
+def card(P, out, data):
+    ctx = Ctx(); e = P["electric"]
     langs, total = data.get("languages") or {}, data.get("total_bytes", 0)
     items = visible(langs)
     gen = data.get("generated", "")
@@ -121,8 +121,8 @@ def card(P, out, data, prof, score, letter, breakdown):
     body = []
     body.append(f'<text x="36" y="48" font-family="{SANS}" font-size="22" font-weight="800" fill="{P["text"]}">Top Usage Languages</text>')
     body.append(f'<text x="36" y="70" font-family="{SANS}" font-size="13" fill="{P["muted"]}">@{USERNAME} · byte share across {data.get("repos_scanned", 0)} own public repositories · updated {gen}</text>')
-    body.append(f'<g><circle cx="948" cy="44" r="4.5" fill="{P["good"]}"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>'
-                f'<text x="938" y="49" text-anchor="end" font-family="{MONO}" font-size="12" font-weight="700" fill="{P["good"]}">LIVE</text></g>')
+    body.append(f'<g><circle cx="656" cy="44" r="4.5" fill="{P["good"]}"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>'
+                f'<text x="646" y="49" text-anchor="end" font-family="{MONO}" font-size="12" font-weight="700" fill="{P["good"]}">LIVE</text></g>')
 
     # languages card
     cx0, cy0, cw, ch = 36, 92, 636, 306
@@ -151,32 +151,16 @@ def card(P, out, data, prof, score, letter, breakdown):
             f'<text x="{lx+20}" y="{ly}" font-family="{SANS}" font-size="13.5" fill="{P["muted"]}">'
             f'<tspan font-weight="700" fill="{P["text"]}">{esc(name)}</tspan> {share:.2f}%</text>'))
 
-    # grade ring
-    gx, gy, gr, sw = 830, 214, 78, 13
-    circ = 2 * 3.141592653589793 * gr
-    body.append(f'<text x="{gx}" y="118" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" letter-spacing="2" fill="{P["muted"]}">PROFILE GRADE</text>')
-    body.append(f'<circle cx="{gx}" cy="{gy}" r="{gr}" fill="none" stroke="{P["dim"]}" stroke-opacity=".35" stroke-width="{sw}"/>')
-    body.append(f'<circle cx="{gx}" cy="{gy}" r="{gr}" fill="none" stroke="url(#gg)" stroke-width="{sw}" stroke-linecap="round" '
-                f'stroke-dasharray="{f(circ)}" stroke-dashoffset="{f(circ)}" transform="rotate(-90 {gx} {gy})">'
-                f'<animate attributeName="stroke-dashoffset" from="{f(circ)}" to="{f(circ*(1-score/100))}" dur="1.4s" begin=".5s" fill="freeze"/></circle>')
-    body.append(fade(.9, f'<text x="{gx}" y="{gy+17}" text-anchor="middle" font-family="{SANS}" font-size="46" font-weight="800" fill="{P["text"]}">{letter}</text>'))
-    body.append(fade(1.2, f'<text x="{gx}" y="{gy+gr+38}" text-anchor="middle" font-family="{MONO}" font-size="12" font-weight="700" fill="{e}">{score} / 100</text>'))
-    body.append(fade(1.4, f'<text x="{gx}" y="{gy+gr+58}" text-anchor="middle" font-family="{SANS}" font-size="11" fill="{P["muted"]}">{prof.get("commits",0)} commits · {prof.get("active",0)} active days</text>'))
-    body.append(fade(1.5, f'<text x="{gx}" y="{gy+gr+74}" text-anchor="middle" font-family="{SANS}" font-size="11" fill="{P["muted"]}">{prof.get("stars",0)} stars · {prof.get("repos",0)} repos · {prof.get("lang_count",0)} languages</text>'))
-    body.append(fade(1.6, f'<text x="{gx}" y="{gy+gr+92}" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{P["dim"]}">volume {breakdown["volume"]} · consistency {breakdown["consistency"]} · impact {breakdown["impact"]}</text>'))
-    body.append(fade(1.7, f'<text x="{gx}" y="{gy+gr+106}" text-anchor="middle" font-family="{MONO}" font-size="10" fill="{P["dim"]}">breadth {breakdown["breadth"]} · reach {breakdown["reach"]}</text>'))
-
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t">
-<title id="t">Top usage languages of @{USERNAME}: {", ".join(f"{n} {s:.2f}%" for n, s in items)}. Profile grade {letter} ({score}/100)</title>
+<title id="t">Top usage languages of @{USERNAME}: {", ".join(f"{n} {s:.2f}%" for n, s in items)}</title>
 <defs><clipPath id="rc"><rect width="{W}" height="{H}" rx="22"/></clipPath>
 <linearGradient id="bgf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{P["bg"][0]}"/><stop offset=".55" stop-color="{P["bg"][1]}"/><stop offset="1" stop-color="{P["bg"][2]}"/></linearGradient>
-<linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{roy}"/><stop offset="1" stop-color="{e}"/></linearGradient>
 <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="{P["grid"]}" stroke-opacity="{P["grid_op"]}"/></pattern></defs>
 <g clip-path="url(#rc)"><rect width="{W}" height="{H}" fill="url(#bgf)"/><rect width="{W}" height="{H}" fill="url(#grid)"/>{"".join(body)}</g>
 <rect x=".75" y=".75" width="{W-1.5}" height="{H-1.5}" rx="21.5" fill="none" stroke="{P["border"]}" stroke-opacity="{P["border_op"]}" stroke-width="1.5"/></svg>
 '''
     Path(out).write_text(svg, encoding="utf-8")
-    print(out, f"{len(svg)/1024:.0f} KB", f"grade {letter} {score}", [(n, s) for n, s in items])
+    print(out, f"{len(svg)/1024:.0f} KB", [(n, s) for n, s in items])
 
 
 if __name__ == "__main__":
@@ -185,8 +169,5 @@ if __name__ == "__main__":
     except Exception as ex:
         print("live fetch failed, using bundled data:", ex)
     data = json.loads(LANGDATA.read_text())
-    prof = stats() if LANGDATA.exists() else {}
-    prof["lang_count"] = len(data.get("languages") or {})
-    score, letter, bd = grade(prof)
-    card(DARK, ROOT/"assets"/"languages.svg", data, prof, score, letter, bd)
-    card(LIGHT, ROOT/"assets"/"languages-light.svg", data, prof, score, letter, bd)
+    card(DARK, ROOT/"assets"/"languages.svg", data)
+    card(LIGHT, ROOT/"assets"/"languages-light.svg", data)
