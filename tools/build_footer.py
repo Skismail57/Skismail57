@@ -28,7 +28,7 @@ def build(P, out):
         typed(ctx, 520, 106, "Thank you for stopping by.", 13, P["text"], 2.4, 0.04, weight=700),
         typed(ctx, 520, 128, "Let's build something great together.", 12.5, t, 3.6, 0.035, P["cursor"]),
         # right: portfolio pill + icons
-        fade(1.5, f'<rect x="1004" y="40" width="{pw-12}" height="40" rx="20" fill="url(#fg)"/>' + icon("portfolio", 1022, 51, 26, 17.5)
+        fade(1.5, f'<rect x="1004" y="40" width="{pw-12}" height="40" rx="20" fill="url(#fg)"/>' + icon("portfolio", 1022, 47, 26)
             + f'<text x="1056" y="65" font-family="{SANS}" font-size="12.5" font-weight="700" fill="#FFFFFF" textLength="184" lengthAdjust="spacingAndGlyphs">{PORTFOLIO}</text>'),
         row,
         f'<path d="{d}" stroke="{dim}" stroke-opacity=".5" stroke-width="1.4" stroke-linecap="round"/>',
