@@ -36,6 +36,14 @@ My main focus is Python, with experience in Flask, Django, REST APIs and databas
 
 Holding a Diploma in Computer Science and a BE in AI & Machine Learning, along with practical internship experience, I'm now seeking a developer role where I can build impactful products and grow with a strong engineering team. Explore my work to see how I build and solve problems.
 
+**Areas of Focus**
+
+Open to full-time developer roles in Python backend and full stack web development.
+
+- **Backend Development:** secure REST APIs and scalable web applications with Python, Django, FastAPI and Flask, with JWT authentication
+- **Database Design:** schema design, normalization and optimization with PostgreSQL, MySQL, SQLite and MongoDB
+- **Frontend:** responsive interfaces with JavaScript, TypeScript, React, Next.js, Tailwind CSS and Bootstrap
+
 </td>
 </tr>
 </table>
