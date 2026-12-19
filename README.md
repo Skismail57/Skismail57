@@ -53,35 +53,11 @@ Holding a Diploma in Computer Science and a BE in AI & Machine Learning, along w
 ## Tech Stack
 
 <div align="center">
-
-**Backend**
-<br>
-<img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,nodejs&theme=dark" alt="Python, Django, FastAPI, Flask, Node.js" height="48" />
-
-**Frontend**
-<br>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Bootstrap" height="48" />
-
-**Databases**
-<br>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb&theme=dark" alt="PostgreSQL, MySQL, SQLite, MongoDB" height="48" />
-
-**AI, ML &amp; Data**
-<br>
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,scikitlearn&theme=dark" alt="TensorFlow, PyTorch, scikit-learn" height="48" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" height="48" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" height="48" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="48" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" height="48" />
-
-**DevOps &amp; Cloud**
-<br>
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,aws&theme=dark" alt="Git, GitHub, GitHub Actions, Docker, Kubernetes, AWS" height="48" />
-
-**Tools**
-<br>
-<img src="https://skillicons.dev/icons?i=vscode,pycharm,figma,linux&theme=dark" alt="VS Code, PyCharm, Figma, Linux" height="48" />
-
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack.svg?v=1">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg?v=1">
+  <img alt="Tech stack: Languages &amp; Frameworks, DevOps &amp; Cloud, AI, ML &amp; Data Science, Data Analyst &amp; BI, Tools &amp; Platforms" src="./assets/tech-stack.svg?v=1" width="100%">
+</picture>
 </div>
 
 ## Contribution Analytics
@@ -92,6 +68,12 @@ Holding a Diploma in Computer Science and a BE in AI & Machine Learning, along w
   <source media="(prefers-color-scheme: light)" srcset="./assets/analytics-light.svg?v=25">
   <img alt="Live contribution analytics dashboard: KPIs, monthly bars, weekday chart, cumulative growth, activity mix, heatmap, GitHub overview and top languages" src="./assets/analytics.svg?v=25" width="100%">
 </picture>
+</div>
+
+## Trophies &amp; Achievements
+
+<div align="center">
+<img alt="GitHub trophies and achievements for Skismail57" src="https://github-trophies.vercel.app/?username=Skismail57&title=MultiLanguage,LongTimeUser,Commits,Stars,Repositories,Followers,PullRequest&column=7&margin-w=10&margin-h=10&theme=algolia" width="100%">
 </div>
 
 ## Build Pipeline
