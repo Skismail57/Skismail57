@@ -74,6 +74,16 @@ Open to full-time developer roles in Python backend and full stack web developme
 <img alt="Animated showcase of S K Ismail's projects" src="./assets/projects.svg?v=1" width="100%">
 </div>
 
+## Top Usage Languages
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages.svg?v=1">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg?v=1">
+  <img alt="Top usage languages of S K Ismail by byte share across his own public repositories, with a live profile grade ring" src="./assets/languages.svg?v=1" width="100%">
+</picture>
+</div>
+
 ## Contribution Analytics
 
 <div align="center">

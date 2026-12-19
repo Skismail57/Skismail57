@@ -1,0 +1,129 @@
+{
+ "user": "Skismail57",
+ "generated": "2026-12-19",
+ "source": "GitHub REST API",
+ "repos_scanned": 12,
+ "total_bytes": 130766581,
+ "languages": {
+  "Python": {
+   "bytes": 97295238,
+   "repos": 9,
+   "percent": 74.4
+  },
+  "HTML": {
+   "bytes": 2563390,
+   "repos": 9,
+   "percent": 1.96
+  },
+  "JavaScript": {
+   "bytes": 24435957,
+   "repos": 8,
+   "percent": 18.69
+  },
+  "CSS": {
+   "bytes": 2816313,
+   "repos": 8,
+   "percent": 2.15
+  },
+  "Dockerfile": {
+   "bytes": 6011,
+   "repos": 5,
+   "percent": 0.0
+  },
+  "Mako": {
+   "bytes": 635,
+   "repos": 1,
+   "percent": 0.0
+  },
+  "Solidity": {
+   "bytes": 3405,
+   "repos": 1,
+   "percent": 0.0
+  },
+  "C": {
+   "bytes": 947962,
+   "repos": 2,
+   "percent": 0.72
+  },
+  "PowerShell": {
+   "bytes": 53204,
+   "repos": 2,
+   "percent": 0.04
+  },
+  "Batchfile": {
+   "bytes": 7365,
+   "repos": 3,
+   "percent": 0.01
+  },
+  "Go Template": {
+   "bytes": 969,
+   "repos": 2,
+   "percent": 0.0
+  },
+  "Procfile": {
+   "bytes": 68,
+   "repos": 1,
+   "percent": 0.0
+  },
+  "PLpgSQL": {
+   "bytes": 34553,
+   "repos": 2,
+   "percent": 0.03
+  },
+  "Cython": {
+   "bytes": 1141590,
+   "repos": 1,
+   "percent": 0.87
+  },
+  "XSLT": {
+   "bytes": 153479,
+   "repos": 1,
+   "percent": 0.12
+  },
+  "C++": {
+   "bytes": 122885,
+   "repos": 1,
+   "percent": 0.09
+  },
+  "Jinja": {
+   "bytes": 91646,
+   "repos": 1,
+   "percent": 0.07
+  },
+  "GAP": {
+   "bytes": 18052,
+   "repos": 1,
+   "percent": 0.01
+  },
+  "Shell": {
+   "bytes": 16855,
+   "repos": 2,
+   "percent": 0.01
+  },
+  "Roff": {
+   "bytes": 10538,
+   "repos": 1,
+   "percent": 0.01
+  },
+  "Nushell": {
+   "bytes": 3265,
+   "repos": 1,
+   "percent": 0.0
+  },
+  "Makefile": {
+   "bytes": 682,
+   "repos": 1,
+   "percent": 0.0
+  },
+  "Java": {
+   "bytes": 880998,
+   "repos": 2,
+   "percent": 0.67
+  },
+  "TypeScript": {
+   "bytes": 161521,
+   "repos": 1,
+   "percent": 0.12
+  }
+ }
+}
