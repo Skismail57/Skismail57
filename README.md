@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg?v=24">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=24">
-  <img alt="S K Ismail - Python Backend Developer | Full Stack Web Developer. Portfolio: sk-ismail-portfolio.onrender.com" src="./assets/banner.svg?v=24" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg?v=25">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=25">
+  <img alt="S K Ismail - Python Backend Developer | Full Stack Web Developer. Portfolio: sk-ismail-portfolio.onrender.com" src="./assets/banner.svg?v=25" width="100%">
 </picture>
 
 <p align="center">
