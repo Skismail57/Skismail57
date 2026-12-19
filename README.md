@@ -36,19 +36,6 @@ My main focus is Python, with experience in Flask, Django, REST APIs and databas
 
 Holding a Diploma in Computer Science and a BE in AI & Machine Learning, along with practical internship experience, I'm now seeking a developer role where I can build impactful products and grow with a strong engineering team. Explore my work to see how I build and solve problems.
 
-**Areas of Focus**
-- **Backend Development:** secure REST APIs and scalable web applications with Python, Django, FastAPI and Flask, with JWT authentication
-- **Database Design:** schema design, normalization and optimization with PostgreSQL, MySQL, SQLite and MongoDB
-- **AI/ML & Data:** machine learning with scikit-learn, Pandas and NumPy, data analysis and visualization with Tableau and Matplotlib, and AI features added to real applications
-- **AI-DevOps & Cloud:** Docker, Kubernetes, AWS and CI/CD with GitHub Actions
-- **Frontend:** responsive interfaces with JavaScript, TypeScript, React, Next.js, Tailwind CSS and Bootstrap
-
-**Currently**
-- Open to full-time developer roles in Python backend and full stack web development
-- Building secure REST APIs and web applications with Django and FastAPI
-- Adding AI and machine learning features to real applications
-- Applying AI-DevOps and cloud-native skills from my IBM and Rooman Technologies training
-
 </td>
 </tr>
 </table>
@@ -101,9 +88,9 @@ Holding a Diploma in Computer Science and a BE in AI & Machine Learning, along w
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg?v=24">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/analytics-light.svg?v=24">
-  <img alt="Live contribution analytics dashboard: KPIs, monthly bars, weekday chart, cumulative growth, activity mix, heatmap, GitHub overview and top languages" src="./assets/analytics.svg?v=24" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg?v=25">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/analytics-light.svg?v=25">
+  <img alt="Live contribution analytics dashboard: KPIs, monthly bars, weekday chart, cumulative growth, activity mix, heatmap, GitHub overview and top languages" src="./assets/analytics.svg?v=25" width="100%">
 </picture>
 </div>
 
