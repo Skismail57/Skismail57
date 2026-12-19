@@ -4,14 +4,16 @@
   <img alt="S K Ismail - Python Backend Developer | Full Stack Web Developer. Portfolio: sk-ismail-portfolio.onrender.com" src="./assets/banner.svg?v=25" width="100%">
 </picture>
 
-<p align="center">
-  <a href="https://sk-ismail-portfolio.onrender.com/"><img src="./assets/icons/portfolio.png?v=24" alt="Portfolio" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://github.com/Skismail57"><img src="./assets/icons/github.png?v=24" alt="GitHub" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/s-k-ismail-b5ba942b7"><img src="./assets/icons/linkedin.png?v=24" alt="LinkedIn" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="mailto:shaikhmismail66@gmail.com"><img src="./assets/icons/gmail.png?v=24" alt="Email" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://wa.me/918904851665"><img src="./assets/icons/whatsapp.png?v=24" alt="WhatsApp" width="40" height="40"></a>&nbsp;&nbsp;
-  <img src="./assets/icons/location.png?v=24" alt="Bengaluru, India" width="40" height="40">
-</p>
+<table align="center" border="0">
+<tr align="center">
+  <td valign="middle"><a href="https://sk-ismail-portfolio.onrender.com/"><img src="./assets/icons/portfolio.png?v=24" alt="Portfolio" width="34" height="34"></a>&nbsp;Portfolio</td>
+  <td valign="middle"><a href="https://github.com/Skismail57"><img src="./assets/icons/github.png?v=24" alt="GitHub" width="34" height="34"></a>&nbsp;GitHub</td>
+  <td valign="middle"><a href="https://www.linkedin.com/in/s-k-ismail-b5ba942b7"><img src="./assets/icons/linkedin.png?v=24" alt="LinkedIn" width="34" height="34"></a>&nbsp;LinkedIn</td>
+  <td valign="middle"><a href="mailto:shaikhmismail66@gmail.com"><img src="./assets/icons/gmail.png?v=24" alt="Gmail" width="34" height="34"></a>&nbsp;Gmail</td>
+  <td valign="middle"><a href="https://wa.me/918904851665"><img src="./assets/icons/whatsapp.png?v=24" alt="WhatsApp" width="34" height="34"></a>&nbsp;WhatsApp</td>
+  <td valign="middle"><img src="./assets/icons/location.png?v=24" alt="Bengaluru, India" width="34" height="34">&nbsp;Bengaluru,&nbsp;India</td>
+</tr>
+</table>
 
 <p align="center"><b>Bengaluru, Karnataka, India</b> &nbsp;·&nbsp; <a href="https://sk-ismail-portfolio.onrender.com/">sk-ismail-portfolio.onrender.com</a></p>
 
