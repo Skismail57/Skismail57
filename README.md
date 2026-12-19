@@ -62,9 +62,9 @@ Open to full-time developer roles in Python backend and full stack web developme
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack.svg?v=1">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg?v=1">
-  <img alt="Tech stack: Languages &amp; Frameworks, DevOps &amp; Cloud, AI, ML &amp; Data Science, Data Analyst &amp; BI, Tools &amp; Platforms" src="./assets/tech-stack.svg?v=1" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-stack.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-stack-light.svg?v=2">
+  <img alt="Skill tree of S K Ismail: 33 unlocked technologies across languages, DevOps, AI/ML, BI and tools" src="./assets/tech-stack.svg?v=2" width="100%">
 </picture>
 </div>
 
