@@ -1,6 +1,7 @@
 name: Refresh contribution activity
 on:
   schedule: [{cron: "0 */6 * * *"}]
+  push: {branches: [main]}
   workflow_dispatch:
 permissions:
   contents: write
