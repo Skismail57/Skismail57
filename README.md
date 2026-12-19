@@ -1,16 +1,16 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg?v=21">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=21">
-  <img alt="S K Ismail - Python Backend Developer | Full Stack Web Developer. Portfolio: sk-ismail-portfolio.onrender.com" src="./assets/banner.svg?v=21" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner.svg?v=22">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg?v=22">
+  <img alt="S K Ismail - Python Backend Developer | Full Stack Web Developer. Portfolio: sk-ismail-portfolio.onrender.com" src="./assets/banner.svg?v=22" width="100%">
 </picture>
 
 <p align="center">
-  <a href="https://sk-ismail-portfolio.onrender.com/"><img src="./assets/icons/portfolio.png?v=21" alt="Portfolio" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://github.com/Skismail57"><img src="./assets/icons/github.png?v=21" alt="GitHub" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/s-k-ismail-b5ba942b7"><img src="./assets/icons/linkedin.png?v=21" alt="LinkedIn" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="mailto:shaikhmismail66@gmail.com"><img src="./assets/icons/gmail.png?v=21" alt="Email" width="40" height="40"></a>&nbsp;&nbsp;
-  <a href="https://wa.me/918904851665"><img src="./assets/icons/whatsapp.png?v=21" alt="WhatsApp" width="40" height="40"></a>&nbsp;&nbsp;
-  <img src="./assets/icons/location.png?v=21" alt="Bengaluru, India" width="40" height="40">
+  <a href="https://sk-ismail-portfolio.onrender.com/"><img src="./assets/icons/portfolio.png?v=22" alt="Portfolio" width="40" height="40"></a>&nbsp;&nbsp;
+  <a href="https://github.com/Skismail57"><img src="./assets/icons/github.png?v=22" alt="GitHub" width="40" height="40"></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/s-k-ismail-b5ba942b7"><img src="./assets/icons/linkedin.png?v=22" alt="LinkedIn" width="40" height="40"></a>&nbsp;&nbsp;
+  <a href="mailto:shaikhmismail66@gmail.com"><img src="./assets/icons/gmail.png?v=22" alt="Email" width="40" height="40"></a>&nbsp;&nbsp;
+  <a href="https://wa.me/918904851665"><img src="./assets/icons/whatsapp.png?v=22" alt="WhatsApp" width="40" height="40"></a>&nbsp;&nbsp;
+  <img src="./assets/icons/location.png?v=22" alt="Bengaluru, India" width="40" height="40">
 </p>
 
 <p align="center"><b>Bengaluru, Karnataka, India</b> &nbsp;·&nbsp; <a href="https://sk-ismail-portfolio.onrender.com/">sk-ismail-portfolio.onrender.com</a></p>
@@ -21,7 +21,7 @@
 <tr>
 <td width="34%" align="center" valign="top">
 
-<img src="./assets/lanyard.svg?v=21" alt="S K Ismail ID badge" width="300">
+<img src="./assets/lanyard.svg?v=22" alt="S K Ismail ID badge" width="300">
 
 </td>
 <td width="66%" valign="top">
@@ -55,30 +55,53 @@ Holding a Diploma in Computer Science and a BE in AI & Machine Learning, along w
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/live-terminal.svg?v=21">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/live-terminal-light.svg?v=21">
-  <img alt="Terminal showing S K Ismail skills, education, experience and contact details" src="./assets/live-terminal.svg?v=21" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/live-terminal.svg?v=22">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/live-terminal-light.svg?v=22">
+  <img alt="Terminal showing S K Ismail skills, education, experience and contact details" src="./assets/live-terminal.svg?v=22" width="100%">
 </picture>
 </div>
 
 ## Tech Stack
 
-| Domain | Tools |
-| :-- | :-- |
-| **Backend** | Python, Django, FastAPI, Flask, Node.js, REST APIs, JWT |
-| **Frontend** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Bootstrap |
-| **Databases** | PostgreSQL, MySQL, SQLite, MongoDB |
-| **AI, ML & Data** | scikit-learn, Pandas, NumPy, Jupyter, Matplotlib, Tableau |
-| **DevOps & Cloud** | Git, GitHub, GitHub Actions, Docker, Kubernetes, AWS |
-| **Tools** | VS Code, PyCharm, Figma, Linux |
+<div align="center">
 
-## Contribution Activity
+**Backend**
+<br>
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,flask,nodejs&theme=dark" alt="Python, Django, FastAPI, Flask, Node.js" height="48" />
+
+**Frontend**
+<br>
+<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nextjs,tailwind,bootstrap&theme=dark" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Bootstrap" height="48" />
+
+**Databases**
+<br>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb&theme=dark" alt="PostgreSQL, MySQL, SQLite, MongoDB" height="48" />
+
+**AI, ML &amp; Data**
+<br>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,scikitlearn&theme=dark" alt="TensorFlow, PyTorch, scikit-learn" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="48" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" height="48" />
+
+**DevOps &amp; Cloud**
+<br>
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,kubernetes,aws&theme=dark" alt="Git, GitHub, GitHub Actions, Docker, Kubernetes, AWS" height="48" />
+
+**Tools**
+<br>
+<img src="https://skillicons.dev/icons?i=vscode,pycharm,figma,linux&theme=dark" alt="VS Code, PyCharm, Figma, Linux" height="48" />
+
+</div>
+
+## Contribution Analytics
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-skyline.svg?v=21">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-skyline-light.svg?v=21">
-  <img alt="Contribution activity: totals, streaks, monthly bars and daily heatmap" src="./assets/contrib-skyline.svg?v=21" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics.svg?v=22">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/analytics-light.svg?v=22">
+  <img alt="Live contribution analytics dashboard: KPIs, monthly bars, weekday chart, cumulative growth, activity mix, heatmap, GitHub overview and top languages" src="./assets/analytics.svg?v=22" width="100%">
 </picture>
 </div>
 
@@ -86,9 +109,19 @@ Holding a Diploma in Computer Science and a BE in AI & Machine Learning, along w
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline.svg?v=21">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg?v=21">
-  <img alt="Animated CI/CD pipeline: code, test, build, docker, deploy" src="./assets/pipeline.svg?v=21" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline.svg?v=22">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-light.svg?v=22">
+  <img alt="Animated CI/CD pipeline: code, test, build, docker, deploy" src="./assets/pipeline.svg?v=22" width="100%">
+</picture>
+</div>
+
+## Contribution Activity
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/contrib-skyline.svg?v=22">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/contrib-skyline-light.svg?v=22">
+  <img alt="Contribution activity: totals, streaks, monthly bars and daily heatmap" src="./assets/contrib-skyline.svg?v=22" width="100%">
 </picture>
 </div>
 
@@ -96,8 +129,8 @@ Holding a Diploma in Computer Science and a BE in AI & Machine Learning, along w
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer.svg?v=21">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg?v=21">
-  <img alt="S K Ismail - Python Backend Developer. Open to developer roles. sk-ismail-portfolio.onrender.com" src="./assets/footer.svg?v=21" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer.svg?v=22">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg?v=22">
+  <img alt="S K Ismail - Python Backend Developer. Open to developer roles. sk-ismail-portfolio.onrender.com" src="./assets/footer.svg?v=22" width="100%">
 </picture>
 </div>
